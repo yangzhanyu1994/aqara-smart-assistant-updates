@@ -1,7 +1,7 @@
 {
-  "version": "1.0.1",
-  "versionCode": 3,
-  "apkUrl": "https://github.com/yangzhanyu1994/aqara-smart-assistant-updates/releases/download/v1.0.1/aqara-smart-assistant-v1.0.1.apk",
-  "sha256": "6f23f568abd708ecc9138b6c2310d57129c5c0e9eed9c1e4c5a02a8fa31f6946",
-  "notes": "v1.0.1：thinking-orbs 动态思考球、权限入口、豆包通话开场白、自定义多协议模型接入、设置折叠与关于、中英文、输入法修复。"
+  "version": "1.0.2",
+  "versionCode": 4,
+  "apkUrl": "https://github.com/yangzhanyu1994/aqara-smart-assistant-updates/releases/download/v1.0.2/aqara-smart-assistant-v1.0.2.apk",
+  "sha256": "d662c93f0061ec524f0e652dbd7958fa2cd7c67d01b27404e002f2edc8a78588",
+  "notes": "v1.0.2：手机触发与传感器联动自动化、记忆偏好/场景/自动化页、首页位置、权限修复、悬浮窗重排、5秒静默与「退下吧」挂断、主动智能推荐、自定义MCP、设置毛玻璃折叠、设备卡开关修复、首页新版本提示、输入栏统一、通话页对话气泡。"
 }
