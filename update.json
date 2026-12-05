@@ -1,7 +1,7 @@
 {
-  "version": "1.0.3",
-  "versionCode": 5,
-  "apkUrl": "https://github.com/yangzhanyu1994/aqara-smart-assistant-updates/releases/download/v1.0.3/aqara-smart-assistant-v1.0.3.apk",
-  "sha256": "9749f5e54726ff8a385df2fb77a0eea50cd708d10fd07fe9a9e7f6ba19c6f9e3",
-  "notes": "v1.0.3：手动自动化编辑器（多条件且/或、地图选点与半径、设备/场景/播报/通知/延时动作、试运行）、权限精简（去高德与厂商自启动）、输入栏黑条修复与胶囊压矮、标题改为Aqara数字助手、AI可获取手机位置、记忆图谱展示与场景块压缩、首页位置行对齐。"
+  "version": "1.0.4",
+  "versionCode": 6,
+  "apkUrl": "https://github.com/yangzhanyu1994/aqara-smart-assistant-updates/releases/download/v1.0.4/aqara-smart-assistant-v1.0.4.apk",
+  "sha256": "7a48b39ca7d7517cd08064d3aa1e89c1198c7ce0436c3e8a920a4095935aaec4",
+  "notes": "v1.0.4：全屏「当/且/就」自动化编辑页（设备/时间/蓝牙/WiFi/位置触发，可选状态条件，场景/设备/通知/延时动作）、规则启用停用开关与执行一次、首页底部三条等高、顶部筛选文字居中。"
 }
