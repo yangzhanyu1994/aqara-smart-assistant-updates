@@ -1,7 +1,7 @@
 {
-  "version": "1.0.9",
-  "versionCode": 11,
-  "apkUrl": "https://github.com/yangzhanyu1994/aqara-smart-assistant-updates/releases/download/v1.0.9/aqara-smart-assistant-v1.0.9.apk",
-  "sha256": "25aa105cd0b25def07fe7d05d1f4ea3953698c29d0118858659e4c1f410bb5a4",
-  "notes": "悬浮窗优化：不再带出主页、看得更清楚、动态球居中；说完自动发送；播报完自动继续听，3 秒不说话自动退出。"
+  "version": "1.0.10",
+  "versionCode": 12,
+  "apkUrl": "https://github.com/yangzhanyu1994/aqara-smart-assistant-updates/releases/download/v1.0.10/aqara-smart-assistant-v1.0.10.apk",
+  "sha256": "9bd4e38e7c9309a9ffafbf232b399f8fcf8a7bdafe428e6790f86228b70059cb",
+  "notes": "悬浮窗改成和 Mika 一致的样式：底部白色圆角卡片、居中蓝色点阵球、完整输入栏。"
 }
