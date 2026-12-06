@@ -1,7 +1,7 @@
 {
-  "version": "1.0.5",
-  "versionCode": 7,
-  "apkUrl": "https://github.com/yangzhanyu1994/aqara-smart-assistant-updates/releases/download/v1.0.5/aqara-smart-assistant-v1.0.5.apk",
-  "sha256": "989d372b67487d606666f248e06a423103cefc91497b9f134e99d98ac04553dd",
-  "notes": "修复更新按钮点不了：首页横幅与关于页「立即更新」可用，新增下载进度、取消、权限引导与浏览器下载兜底。"
+  "version": "1.0.6",
+  "versionCode": 8,
+  "apkUrl": "https://github.com/yangzhanyu1994/aqara-smart-assistant-updates/releases/download/v1.0.6/aqara-smart-assistant-v1.0.6.apk",
+  "sha256": "5d94c2acf1a3ee4a4d1508b283ac07f08beee49e63c9ff148fcf62faf678074e",
+  "notes": "DeepSeek 恢复为内置默认模型并支持自定义；Aqara MCP 全部工具、资源与日志开放给大模型；可读取系统时间与手机日历；修复自定义 MCP 添加；语音通话报错分类、自动重连与界面重做。"
 }
