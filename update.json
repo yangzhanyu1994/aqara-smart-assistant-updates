@@ -1,7 +1,7 @@
 {
-  "version": "1.0.8",
-  "versionCode": 10,
-  "apkUrl": "https://github.com/yangzhanyu1994/aqara-smart-assistant-updates/releases/download/v1.0.8/aqara-smart-assistant-v1.0.8.apk",
-  "sha256": "2d7d97c2ff9b4806d59af2e438855f8f3df22c525190f99d3271036f8a885adf",
-  "notes": "修复语音朗读读几个字就停止；修复说「关灯」时设备未执行却回复已关。"
+  "version": "1.0.9",
+  "versionCode": 11,
+  "apkUrl": "https://github.com/yangzhanyu1994/aqara-smart-assistant-updates/releases/download/v1.0.9/aqara-smart-assistant-v1.0.9.apk",
+  "sha256": "25aa105cd0b25def07fe7d05d1f4ea3953698c29d0118858659e4c1f410bb5a4",
+  "notes": "悬浮窗优化：不再带出主页、看得更清楚、动态球居中；说完自动发送；播报完自动继续听，3 秒不说话自动退出。"
 }
