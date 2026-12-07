@@ -1,7 +1,7 @@
 {
-  "version": "1.1.7",
-  "versionCode": 20,
-  "apkUrl": "https://github.com/yangzhanyu1994/aqara-smart-assistant-updates/releases/download/v1.1.7/aqara-smart-assistant-v1.1.7.apk",
-  "sha256": "0ed8c32b1c8d643783adf1cd3ffa09febfbf5fa1227949f26536ab67295aad93",
-  "notes": "v1.1.7：根治切模型与点硬件加速闪退（消除线程池 Double Free）；纯 CPU 彻底屏蔽 Vulkan 卸载并升级默认切回稳定极速的 CPU 大核 + Arm KleidiAI；新增加载期 1-token 冒烟自检与三层自动降级；底层失败原因可直接观测，含 v1.1.6 解除死锁与后台安全自恢复修复。"
+  "version": "1.1.8",
+  "versionCode": 21,
+  "apkUrl": "https://github.com/yangzhanyu1994/aqara-smart-assistant-updates/releases/download/v1.1.8/aqara-smart-assistant-v1.1.8.apk",
+  "sha256": "b8c852c7eadc818d88caef80195a7927ee1c4b7c4b8fd4531bafb2f22bba7fd6",
+  "notes": "接入面壁 ModelBest VoxCPM2 语音合成、MiniCPM-o5/o4.5 实时语音通话与本机/豆包 STT 自由切换"
 }
