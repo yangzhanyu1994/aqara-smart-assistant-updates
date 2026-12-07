@@ -1,7 +1,7 @@
 {
-  "version": "1.1.0",
-  "versionCode": 13,
-  "apkUrl": "https://github.com/yangzhanyu1994/aqara-smart-assistant-updates/releases/download/v1.1.0/aqara-smart-assistant-v1.1.0.apk",
-  "sha256": "b3a97af242b16a6cbb14079f647093a2044d584f9c0def61a59f2aab4710a841",
-  "notes": "MiniCPM S2：新增 MiniCPM 端侧本地推理与端云三模式切换、Agent 工具筛选与状态回读防虚报、MCP 安全加固与高风险确认流。"
+  "version": "1.1.1",
+  "versionCode": 14,
+  "apkUrl": "https://github.com/yangzhanyu1994/aqara-smart-assistant-updates/releases/download/v1.1.1/aqara-smart-assistant-v1.1.1.apk",
+  "sha256": "281f5a85e2d00dbf92ab24f7d4e4773bc02c08d60077499db3baf9f06e879e06",
+  "notes": "修复端侧 MiniCPM 模型加载后对话无输出停留在 ... 的流式发射异常，补充思考块过滤恢复与错误状态提示，提升端侧交互稳定性。"
 }
