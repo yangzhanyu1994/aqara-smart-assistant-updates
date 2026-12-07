@@ -1,7 +1,7 @@
 {
-  "version": "1.0.10",
-  "versionCode": 12,
-  "apkUrl": "https://github.com/yangzhanyu1994/aqara-smart-assistant-updates/releases/download/v1.0.10/aqara-smart-assistant-v1.0.10.apk",
-  "sha256": "9bd4e38e7c9309a9ffafbf232b399f8fcf8a7bdafe428e6790f86228b70059cb",
-  "notes": "悬浮窗改成和 Mika 一致的样式：底部白色圆角卡片、居中蓝色点阵球、完整输入栏。"
+  "version": "1.1.0",
+  "versionCode": 13,
+  "apkUrl": "https://github.com/yangzhanyu1994/aqara-smart-assistant-updates/releases/download/v1.1.0/aqara-smart-assistant-v1.1.0.apk",
+  "sha256": "b3a97af242b16a6cbb14079f647093a2044d584f9c0def61a59f2aab4710a841",
+  "notes": "MiniCPM S2：新增 MiniCPM 端侧本地推理与端云三模式切换、Agent 工具筛选与状态回读防虚报、MCP 安全加固与高风险确认流。"
 }
