@@ -1,7 +1,7 @@
 {
-  "version": "1.1.1",
-  "versionCode": 14,
-  "apkUrl": "https://github.com/yangzhanyu1994/aqara-smart-assistant-updates/releases/download/v1.1.1/aqara-smart-assistant-v1.1.1.apk",
-  "sha256": "281f5a85e2d00dbf92ab24f7d4e4773bc02c08d60077499db3baf9f06e879e06",
-  "notes": "修复端侧 MiniCPM 模型加载后对话无输出停留在 ... 的流式发射异常，补充思考块过滤恢复与错误状态提示，提升端侧交互稳定性。"
+  "version": "1.1.2",
+  "versionCode": 15,
+  "apkUrl": "https://github.com/yangzhanyu1994/aqara-smart-assistant-updates/releases/download/v1.1.2/aqara-smart-assistant-v1.1.2.apk",
+  "sha256": "490ff8b83be17379363866ddb764cf90914eff0c069fbbe6e51f56ba75f6cce2",
+  "notes": "端侧速度与稳定性大幅优化：修复切后台误卸载模型并支持自动恢复；启用 ARM64 i8mm/LLAMAFILE/Flash Attention 与 Prefix KV Cache 复用加速推理；优化端侧提示词长度、闲聊零工具短路及 MiniCPM5 自动重试，界面新增首字耗时与生成速率提示。"
 }
