@@ -1,7 +1,7 @@
 {
-  "version": "1.1.8",
-  "versionCode": 21,
-  "apkUrl": "https://github.com/yangzhanyu1994/aqara-smart-assistant-updates/releases/download/v1.1.8/aqara-smart-assistant-v1.1.8.apk",
-  "sha256": "b8c852c7eadc818d88caef80195a7927ee1c4b7c4b8fd4531bafb2f22bba7fd6",
-  "notes": "接入面壁 ModelBest VoxCPM2 语音合成、MiniCPM-o5/o4.5 实时语音通话与本机/豆包 STT 自由切换"
+  "version": "1.1.9",
+  "versionCode": 22,
+  "apkUrl": "https://github.com/yangzhanyu1994/aqara-smart-assistant-updates/releases/download/v1.1.9/aqara-smart-assistant-v1.1.9.apk",
+  "sha256": "22b3acc57223e7437911b0b680d40ed3db878c16f4aba1abfd90d4f9585f5c36",
+  "notes": "修复面壁实时通话 404 与系统 STT，接入面壁语音转文字、三选一 STT 及 /v1/models 模型探测"
 }
