@@ -1,7 +1,7 @@
 {
-  "version": "1.1.2",
-  "versionCode": 15,
-  "apkUrl": "https://github.com/yangzhanyu1994/aqara-smart-assistant-updates/releases/download/v1.1.2/aqara-smart-assistant-v1.1.2.apk",
-  "sha256": "490ff8b83be17379363866ddb764cf90914eff0c069fbbe6e51f56ba75f6cce2",
-  "notes": "端侧速度与稳定性大幅优化：修复切后台误卸载模型并支持自动恢复；启用 ARM64 i8mm/LLAMAFILE/Flash Attention 与 Prefix KV Cache 复用加速推理；优化端侧提示词长度、闲聊零工具短路及 MiniCPM5 自动重试，界面新增首字耗时与生成速率提示。"
+  "version": "1.1.5",
+  "versionCode": 18,
+  "apkUrl": "https://github.com/yangzhanyu1994/aqara-smart-assistant-updates/releases/download/v1.1.5/aqara-smart-assistant-v1.1.5.apk",
+  "sha256": "53d3efb1f0ff077a0cafb8c0c2bd85a0e681c544796d098a544f01a3dd58680a",
+  "notes": "【v1.1.5 紧急防闪退 + 全栈端侧极限加速 + v1.1.3 全套修复】\n1. 根治冷启动循环闪退：移除启动期无保护自动重载，新增崩溃哨兵自动熔断并安全降级 CPU 模式\n2. JNI C++ 全量异常防护，Vulkan GPU 初始化失败无缝切回 CPU 绝不崩溃\n3. Adreno Vulkan GPU 卸载 + Arm KleidiAI 微内核 + 骁龙大核绑核线程池 + Q8_0 KV + 后台 KV 预热\n4. 新增「硬件加速引擎」开关与精确纯生成速率（tok/s）显示\n5. 含 v1.1.3 全部修复：MiniCPM5-1B 重复熔断、MiniCPM-V-4.7 工具调用与防幻觉拦截、多轮气泡清理"
 }
