@@ -1,7 +1,7 @@
 {
-  "version": "1.1.10",
-  "versionCode": 23,
-  "apkUrl": "https://github.com/yangzhanyu1994/aqara-smart-assistant-updates/releases/download/v1.1.10/aqara-smart-assistant-v1.1.10.apk",
-  "sha256": "bab79426b27bf7348c2932329573a52b0c8f4e4632ab57a0a4becc2f1d7a1c50",
-  "notes": "修复关灯误调亮度色温、过滤未提及参数、支持全屋关灯及修复回复气泡漏显"
+  "version": "1.1.11",
+  "versionCode": 24,
+  "apkUrl": "https://github.com/yangzhanyu1994/aqara-smart-assistant-updates/releases/download/v1.1.11/aqara-smart-assistant-v1.1.11.apk",
+  "sha256": "34e9603a4b96a2f0d18ad544aeaa07d0377186f7daf1e8d063864000e8d32e01",
+  "notes": "修复首页/AI页按下说话松手卡死「正在听」问题，支持异步建连、快速收敛与明确提示"
 }
