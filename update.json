@@ -1,7 +1,7 @@
 {
-  "version": "1.1.12",
-  "versionCode": 25,
-  "apkUrl": "https://github.com/yangzhanyu1994/aqara-smart-assistant-updates/releases/download/v1.1.12/aqara-smart-assistant-v1.1.12.apk",
-  "sha256": "472d47c505922744cad8b3117a869b9a45e77345cade6ac0ea868e6bc51df356",
-  "notes": "修复按下说话总提示未识别清晰语音（改用系统语音识别）；修复「关闭某房间所有灯」误开射灯、漏关灯带"
+  "version": "1.2.0",
+  "versionCode": 26,
+  "apkUrl": "https://github.com/yangzhanyu1994/aqara-smart-assistant-updates/releases/download/v1.2.0/aqara-smart-assistant-v1.2.0.apk",
+  "sha256": "63c9f76d1b116d92b6e3307685062c3ffdfa169af0d86e6d6c2640c490aa231b",
+  "notes": "改进端侧推理、语音识别、实时通话和语音播报的稳定性；新增脱敏性能诊断。"
 }
