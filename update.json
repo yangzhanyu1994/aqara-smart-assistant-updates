@@ -1,7 +1,7 @@
 {
-  "version": "1.2.1",
-  "versionCode": 27,
-  "apkUrl": "https://github.com/yangzhanyu1994/aqara-smart-assistant-updates/releases/download/v1.2.1/aqara-smart-assistant-v1.2.1.apk",
-  "sha256": "0c7bdc38613d3325a7410c5acba8e9f1ca8cadd3246a6b58bd90a1f3f8e1d292",
-  "notes": "改进通话界面、语音识别切换、全屋状态查询和端侧推理策略。"
+  "version": "1.2.2",
+  "versionCode": 28,
+  "apkUrl": "https://github.com/yangzhanyu1994/aqara-smart-assistant-updates/releases/download/v1.2.2/aqara-smart-assistant-v1.2.2.apk",
+  "sha256": "11dbb4699ba8fbe8d17dac6c0cde49b0699cdd3af2df04bde70abef197949bc8",
+  "notes": "改善面壁 O4.5 实时通话的音色稳定性与多句播报，保留手动打断。"
 }
